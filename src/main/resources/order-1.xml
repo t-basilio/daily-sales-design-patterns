@@ -1,0 +1,27 @@
+<order>
+    <product>
+        <description>Sabonete Líquido</description>
+        <quantity>2</quantity>
+        <unitPrice>5.39</unitPrice>
+    </product>
+    <product>
+        <description>Shampoo Anti-caspa</description>
+        <quantity>1</quantity>
+        <unitPrice>12.22</unitPrice>
+    </product>
+    <product>
+        <description>Pasta de Dente</description>
+        <quantity>3</quantity>
+        <unitPrice>9.66</unitPrice>
+    </product>
+    <product>
+        <description>Desodorante</description>
+        <quantity>1</quantity>
+        <unitPrice>15.90</unitPrice>
+    </product>
+    <product>
+        <description>Condicionador</description>
+        <quantity>1</quantity>
+        <unitPrice>10.50</unitPrice>
+    </product>
+</order>

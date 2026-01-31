@@ -1,0 +1,22 @@
+<order>
+    <product>
+        <description>Feijão Carioca</description>
+        <quantity>3</quantity>
+        <unitPrice>6.79</unitPrice>
+    </product>
+    <product>
+        <description>Arroz Branco</description>
+        <quantity>1</quantity>
+        <unitPrice>28.59</unitPrice>
+    </product>
+    <product>
+        <description>Macarrão Espaguete</description>
+        <quantity>3</quantity>
+        <unitPrice>5.99</unitPrice>
+    </product>
+    <product>
+        <description>Oleo De Soja</description>
+        <quantity>2</quantity>
+        <unitPrice>7.89</unitPrice>
+    </product>
+</order>
